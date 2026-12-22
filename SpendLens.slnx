@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SpendLens.Api/SpendLens.Api.csproj" />
+    <Project Path="src/SpendLens.AppHost/SpendLens.AppHost.csproj" />
+    <Project Path="src/SpendLens.ServiceDefaults/SpendLens.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
