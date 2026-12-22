@@ -1,0 +1,7 @@
+main { max-width: 640px; margin: 3rem auto; padding: 0 1rem; text-align: left; }
+.sub { color: #5d6b82; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: 0.6rem 0.8rem; border-bottom: 1px solid #e2e6ef; }
+th { text-align: left; font-size: 0.8rem; text-transform: uppercase; color: #5d6b82; }
+.num { text-align: right; }
+.error { color: #c8324b; }
